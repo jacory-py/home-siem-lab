@@ -62,7 +62,7 @@ Completed initial lab setup and hands-on alert investigations. Documentation and
 
 This shows Wazuh detecting changes to a test file on my system.
 
-![FIM Test](screenshots/fim-test-redacted.png)
+![FIM Test](fim-test-redacted.png)
 
 ### Registry Investigation
 
