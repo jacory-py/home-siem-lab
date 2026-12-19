@@ -52,9 +52,6 @@ SIEM configuration
 
 Basic vulnerability assessment
 
-Project Status
-
-Completed initial lab setup and hands-on alert investigations. Documentation and screenshots are being organized.
 
 ## Screenshots
 
