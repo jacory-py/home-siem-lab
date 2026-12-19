@@ -55,3 +55,17 @@ Basic vulnerability assessment
 Project Status
 
 Completed initial lab setup and hands-on alert investigations. Documentation and screenshots are being organized.
+
+## Screenshots
+
+### File Integrity Monitoring Test
+
+This shows Wazuh detecting changes to a test file on my system.
+
+![FIM Test](screenshots/fim-test-redacted.png)
+
+### Registry Investigation
+
+This shows an alert I investigated involving a deleted registry key.
+
+![Registry Alert](registry-key-deleted.png)
